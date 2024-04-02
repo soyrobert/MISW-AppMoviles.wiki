@@ -1,11 +1,11 @@
-* Descripción del backlog de producto:
+## * Descripción del backlog de producto:
 TODO
 
-* Backlog de historia de usuario & Puntos de las historias de usuario
+## * Backlog de historia de usuario & Puntos de las historias de usuario
 TODO
 
-* Listado de tareas
+## * Listado de tareas
 TODO
 
-* Diseño de UI
+## * Diseño de UI
 TODO
