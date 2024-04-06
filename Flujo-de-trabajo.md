@@ -1,4 +1,4 @@
-TODO## Repositorios
+## Repositorios
 
 | Nombre | Ubicación (url/directorio) | Propósito |
 |--------|-----------------------------|-----------|
