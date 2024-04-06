@@ -5,12 +5,12 @@
 **Proyecto:**  XX
 **Grupo**: Grupo XX
 
-| **Nombre** | **Rol** |
-|:----------|:-----------------------|
-| Jhon Puentes | 
-| Daniel Gamez | 
-| Maria Alas | 
-| Robert Castro | 
+## Integrantes
+
+- Maria Alas
+- Robert Castro
+- Daniel Gamez
+- Jhon Puentes
 
 * [Reglas del equipo](Reglas-del-equipo)
 * [Inception](Inception)
