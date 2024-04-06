@@ -2,7 +2,7 @@
 
 | Nombre | Ubicación (url/directorio) | Propósito |
 |--------|-----------------------------|-----------|
-| BackVynils | https://github.com/TheSoftwareDesignLab/BackVynils | Backend del proyecto |
+| BackVynils | https://github.com/soyrobert/BackVynils | Backend del proyecto |
 | MISW-AppMoviles | https://github.com/soyrobert/MISW-AppMoviles |   Código App Android  |
 
 ## Ramas
