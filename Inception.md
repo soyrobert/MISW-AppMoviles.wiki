@@ -7,3 +7,6 @@
 
 ## * Contrato
 [Acuerdos y metodologías](https://uniandes-my.sharepoint.com/:w:/g/personal/j_puentesn_uniandes_edu_co/Eb9HI8JiO3VHljsNBfFc078BaH-eRcGwbxku03cDDO7S6w?e=el8jV8)
+
+## * Reunión
+Bitácora de la reunión
