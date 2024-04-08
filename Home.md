@@ -1,9 +1,7 @@
-# Documentación Proyecto: 
+# Documentación Proyecto
 
 ## Datos del Equipo
 
-**Proyecto:**  XX
-**Grupo**: Grupo XX
 
 * [Reglas del equipo](Reglas-del-equipo)
 * [Inception](Inception)
