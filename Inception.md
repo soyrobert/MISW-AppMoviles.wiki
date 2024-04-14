@@ -1,5 +1,5 @@
 ## * Diseño de UI
-[Wiframe en Figma](https://www.figma.com/file/3gnDHqUOuwidmd9lKk7j92/Vinilos-App?node-id=87%3A5635&mode=dev)
+[Wiframe en Figma](https://www.figma.com/file/35NwDnJG0SVSSrGMETPGCk/Vinilos-App-Mockup?type=design&node-id=0-1&mode=design)
 
 ## * Contrato
 [Acuerdos y metodologías](https://uniandes-my.sharepoint.com/:w:/g/personal/j_puentesn_uniandes_edu_co/Eb9HI8JiO3VHljsNBfFc078BaH-eRcGwbxku03cDDO7S6w?e=el8jV8)
