@@ -2,6 +2,7 @@
 
 ## Datos del Equipo
 
+Número de Equipo: 2
 
 * [Reglas del equipo](Reglas-del-equipo)
 * [Inception](Inception)
