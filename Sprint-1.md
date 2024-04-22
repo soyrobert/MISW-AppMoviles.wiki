@@ -1,7 +1,3 @@
-## Retrospectiva 
+## Entregables
 
-A continuación el link de la retrospectiva del sprint inception. Esta fue realizada al inicio del sprint1:
-
-https://miro.com/app/board/uXjVKTjMPcE=/
-
-## APK
+* [Link retrospectiva inception en MIRO](https://miro.com/app/board/uXjVKTjMPcE=/)
