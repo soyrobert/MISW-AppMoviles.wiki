@@ -26,7 +26,6 @@
 ![Diagramas-v5-Contexto drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/ab821b27-4839-49bc-bf30-a144f01702b6)
 
 ## Diagrama de Información:
-![Diagramas-v5-Clases drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/562be1dc-a828-4fbf-8d5a-6e43082cb647)
-
+![Diagramas-v5-Clases drawio (1)](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/24b5798e-0e11-4c32-ac10-2bf50fcf925b)
 
 * [Iteración 1 - Estrategia de pruebas.docx](https://github.com/soyrobert/MISW-AppMoviles/files/15056257/Iteracion.1.-.Estrategia.de.pruebas.docx)
