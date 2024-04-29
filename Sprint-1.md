@@ -1,3 +1,7 @@
+# Video con funcionamiento App
+
+* [Video Funcionamiento App en emulador](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/EW0w7cyMzUBOrKEQpoGy-TABgP01Jn4p7UD0dA0KRTuirg)
+
 # Restrospectiva Inception en MIRO
 
 * [Link retrospectiva inception en MIRO](https://miro.com/app/board/uXjVKTjMPcE=/)
