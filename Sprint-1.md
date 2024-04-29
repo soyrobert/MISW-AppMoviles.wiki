@@ -32,5 +32,5 @@
 ![Diagramas-v5-Clases drawio (1)](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/24b5798e-0e11-4c32-ac10-2bf50fcf925b)
 
 # Estrategia y Resultado Pruebas
+[Iteración 1 - Estrategia  y Resultado de pruebas.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15144707/Iteracion.1.-.Estrategia.y.Resultado.de.pruebas.pdf)
 
-[Iteración 1 - Estrategia  y Resultado de pruebas.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15144603/Iteracion.1.-.Estrategia.y.Resultado.de.pruebas.pdf)
