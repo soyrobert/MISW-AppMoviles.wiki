@@ -1,7 +1,6 @@
-## Entregables
+# Restrospectiva Inception en MIRO
 
 * [Link retrospectiva inception en MIRO](https://miro.com/app/board/uXjVKTjMPcE=/)
-* [Iteración 1 - Diseño Arquitectonico.docx](https://github.com/soyrobert/MISW-AppMoviles/files/15056255/Iteracion.1.-.Diseno.Arquitectonico.docx)
 
 # Diseño Arquitectonico
 ## Funcionalidades de la aplicación:
@@ -27,5 +26,7 @@
 
 ## Diagrama de Información:
 ![Diagramas-v5-Clases drawio (1)](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/24b5798e-0e11-4c32-ac10-2bf50fcf925b)
+
+# Estrategia y Resultado Pruebas
 
 * [Iteración 1 - Estrategia de pruebas.docx](https://github.com/soyrobert/MISW-AppMoviles/files/15056257/Iteracion.1.-.Estrategia.de.pruebas.docx)
