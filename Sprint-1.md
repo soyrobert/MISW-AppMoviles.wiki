@@ -33,4 +33,4 @@
 
 # Estrategia y Resultado Pruebas
 
-* [Iteración 1 - Estrategia de pruebas.docx](https://github.com/soyrobert/MISW-AppMoviles/files/15056257/Iteracion.1.-.Estrategia.de.pruebas.docx)
+[Iteración 1 - Estrategia  y Resultado de pruebas.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15144603/Iteracion.1.-.Estrategia.y.Resultado.de.pruebas.pdf)
