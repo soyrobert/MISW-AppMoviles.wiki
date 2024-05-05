@@ -1,4 +1,4 @@
-# Retrospectiva y Burndown Chart
+# Retrospectiva y Burndown Chart Sprint 1
 
 [Text Retrospectiva y Burndown Chart - Iteracion 1.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15213071/Text.Retrospectiva.y.Burndown.Chart.-.Iteracion.1.pdf)
 
