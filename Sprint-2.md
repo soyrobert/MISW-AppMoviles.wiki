@@ -1,6 +1,7 @@
 # Retrospectiva y Burndown Chart Sprint 1
 
-[Text Retrospectiva y Burndown Chart - Iteracion 1.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15213071/Text.Retrospectiva.y.Burndown.Chart.-.Iteracion.1.pdf)
+[Text Retrospectiva y Burndown Chart - Iteracion 1.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15213092/Text.Retrospectiva.y.Burndown.Chart.-.Iteracion.1.pdf)
+
 
 [Enlace Starfish Miro](https://miro.com/app/board/uXjVKNvjMx4=/?share_link_id=862651722701)
 
