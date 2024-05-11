@@ -15,9 +15,9 @@
 * HU3 Ver el listado de artistas (Sprint 2 - ya implementada)
 * HU4 Ver la información de un artista (Sprint 2 - ya implementada)
 * HU5 Ver el listado de coleccionistas (Sprint 2 - ya implementada)
-* HU6 Ver la información de un coleccionista (Sprint 3 - por implementadar)
-* HU7 Crear nuevo álbum (Sprint 3 - por implementadar)
-* HU9 Comentar y calificar un álbum  (Sprint 3 - por implementadar)
+* HU6 Ver la información de un coleccionista (Sprint 3 - por implementar)
+* HU7 Crear nuevo álbum (Sprint 3 - por implementar)
+* HU9 Comentar y calificar un álbum  (Sprint 3 - por implementar)
 
 ## Diagrama de Componentes:
 ![Diagramas-v5-Componentes drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/0e543258-a400-429d-95d4-3be567d7c3a9)
