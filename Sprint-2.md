@@ -10,21 +10,21 @@
 # Diseño Arquitectonico
 ## Funcionalidades de la aplicación:
 
-1.	Ver catálogo de álbumes
-2.	Ver información de un álbum
-3.	Ver el listado de artistas
-4.	Ver la información de un artista
-5.	Ver el listado de coleccionistas
-6.	Ver la información de un coleccionista
-7.	Crear nuevo álbum
-8.	Comentar y calificar un álbum 
+* HU1 Ver catálogo de álbumes (Sprint 1 - ya implementada)
+* HU2 Ver información de un álbum (Sprint 1 - ya implementada)
+* HU3 Ver el listado de artistas (Sprint 2 - ya implementada)
+* HU4 Ver la información de un artista (Sprint 2 - ya implementada)
+* HU5 Ver el listado de coleccionistas (Sprint 2 - ya implementada)
+* HU6 Ver la información de un coleccionista (Sprint 3 - por implementadar)
+* HU7 Crear nuevo álbum (Sprint 3 - por implementadar)
+* HU9 Comentar y calificar un álbum  (Sprint 3 - por implementadar)
 
 ## Diagrama de Componentes:
 ![Diagramas-v5-Componentes drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/0e543258-a400-429d-95d4-3be567d7c3a9)
 
 
 ## Diagrama de Paquetes:
-![Diagramas-v5-PaquetesV2 drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/5526737a-5fd2-4406-b100-4d99081d459b)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/5be46875-27fb-4d08-983c-45e47706383c)
 
 ## Diagrama de Contexto:
 ![Diagramas-v5-Contexto drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/ab821b27-4839-49bc-bf30-a144f01702b6)
