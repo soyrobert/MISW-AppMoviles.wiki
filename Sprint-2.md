@@ -20,7 +20,7 @@
 * HU9 Comentar y calificar un álbum  (Sprint 3 - por implementar)
 
 ## Diagrama de Componentes:
-![Diagramas-v5-Componentes drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/0e543258-a400-429d-95d4-3be567d7c3a9)
+![componentes](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/8e7cd270-e207-440c-8919-3ba7d3d1f990)
 
 
 ## Diagrama de Paquetes:
