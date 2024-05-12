@@ -51,6 +51,17 @@ Despúes de aplicar las microoptimizaciones:
 
 # Perfilamiento de desempeño
 
+En cada dispositivo se procedió a hacer el análisis de perfilamiento de desempeño con los siguientes pasos sobre la aplicación:
+
+1. abrir aplicación
+2. ir a listado albums
+3. entrar al album 1 y devolverse a listado albums
+4. entrar al album 2 y devolverse a listado albums
+5. ir a listado artistas
+6. entrar al artista 1 y devolverse a listado artistas
+7. ir a listado coleccionistas
+8. ir a home
+
 * [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1)
 * [Perfilamiento dispositivo 2](Perfilamiento-dispositivo-2)
 * [Perfilamiento dispositivo 3](Perfilamiento-dispositivo-3)
