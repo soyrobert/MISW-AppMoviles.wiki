@@ -31,3 +31,9 @@ En el análisis detallado de la memoria se observa que mas del 50% del uso se es
 
 En cuanto al nework, se observa como a medida que se va usando la app hay un uso uniforme de la información enviada y recibido por parte de la aplicación no se observa comportamiento preocupante en este frente: 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/e50bfb01-e47b-4f1a-a8d6-d98311182006)
+
+
+https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/6c314419-3ecc-4f5e-8595-f11f27414d05
+
+
+
