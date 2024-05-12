@@ -52,5 +52,8 @@ Despúes de aplicar las microoptimizaciones:
 # Perfilamiento de desempeño
 
 * [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1)
+* [Perfilamiento dispositivo 2](Perfilamiento-dispositivo-2)
+* [Perfilamiento dispositivo 3](Perfilamiento-dispositivo-3)
+* [Perfilamiento dispositivo 4](Perfilamiento-dispositivo-4)
 
 
