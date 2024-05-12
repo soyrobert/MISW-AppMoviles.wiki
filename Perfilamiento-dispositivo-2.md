@@ -6,8 +6,6 @@
 
 Autor análisis: Robert Castro
 
-El siguiente análisis de perfilamiento es sobre el siguiente emulador: 
-
 ## Estadísticas
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/ba3ee7b8-2953-404b-8545-ddb5995c872e)
