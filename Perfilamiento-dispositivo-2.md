@@ -1,6 +1,6 @@
 # Perfilamiento dispositivo 2 Samsung Galaxy A22
 
-- Versión: Android 13 (Toramisu)
+- Versión: Android 13 (Tiramisu)
 - RAM: 4GB
 - Viewport: 384x719
 
