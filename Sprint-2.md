@@ -35,3 +35,17 @@
 # Estrategia y Resultado Pruebas
 [Iteración 1 - Estrategia  y Resultado de pruebas.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15144707/Iteracion.1.-.Estrategia.y.Resultado.de.pruebas.pdf)
 
+# Microoptimizaciones
+Se realizaron micro optimizaciones utilizando el code inspector de Android Studio
+
+Antes de aplicar las microoptimizaciones:
+
+![antes de microoptimizaciones](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/c0101bbd-bfe2-4fb0-821c-de7594124519)
+
+
+Despúes de aplicar las microoptimizaciones:
+
+![Screenshot 2024-05-11 at 11 43 38 PM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/d1e404b6-0120-4eb0-9ff1-8245e1ef24d4)
+
+
+
