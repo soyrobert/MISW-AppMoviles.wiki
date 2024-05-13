@@ -1,3 +1,7 @@
+# APK
+El apk se encuentra en el release del sprint 2 
+https://github.com/soyrobert/MISW-AppMoviles/releases/tag/Sprint2 
+
 # Retrospectiva y Burndown Chart Sprint 1
 
 [Text Retrospectiva y Burndown Chart - Iteracion 1.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15213092/Text.Retrospectiva.y.Burndown.Chart.-.Iteracion.1.pdf)
