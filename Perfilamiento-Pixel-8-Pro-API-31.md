@@ -28,4 +28,3 @@ El el siguiente grafico se observa:
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/1b8ccb4d-7715-431e-abb9-c55a3c2d0251)
 
-# Video del perfilamiento
