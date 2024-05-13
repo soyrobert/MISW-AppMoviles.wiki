@@ -61,7 +61,7 @@ En cada dispositivo se procedió a hacer el análisis de perfilamiento de desemp
 
 * [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1)
 * [Perfilamiento dispositivo 2 - Samsung Galaxy A22](Perfilamiento-dispositivo-2)
-* [Perfilamiento dispositivo 3](Perfilamiento-dispositivo-3)
+* [Perfilamiento dispositivo 3 - Pixel 7 Pro](Perfilamiento-dispositivo-3-Pixel-7-Pro)
 * [Perfilamiento dispositivo 4](Perfilamiento-dispositivo-4)
 
 # Estrategia y Resultado de Pruebas
