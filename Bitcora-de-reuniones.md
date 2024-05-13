@@ -7,3 +7,9 @@
 * [Semana 3 - Video encuentro](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/EZyVPQvNQjtIkkGYmN7YBCEBMmypZcm12TJ1T0TqxseuCg)
 
 * [Semana 4 - Video encuentro](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/EZDuD4FVgERKo4whkNuuW6YBlnOOt9zfUtDLTRcW89QPyQ)
+
+* [Semana 5 - Video encuentro](https://uniandes-my.sharepoint.com/:v:/g/personal/j_puentesn_uniandes_edu_co/EcQkxi00e9ZDi80bovv33OYBBImJPyiyP0c0Y94U4_AbCQ?e=0EI4LQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+* [Semana 6 - Video encuentro](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/ESlmZzwedb9ImeP5C9od-IMBsPrhgd-8t5bV80XH2GcOmg?e=cJcAfS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+* [Semana 7 - Video encuentro]()
