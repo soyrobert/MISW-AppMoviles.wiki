@@ -12,4 +12,4 @@
 
 * [Semana 6 - Video encuentro](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/ESlmZzwedb9ImeP5C9od-IMBsPrhgd-8t5bV80XH2GcOmg?e=cJcAfS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-* [Semana 7 - Video encuentro]()
+* [Semana 7 - Video encuentro](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/EfSWyCioY5BIopgK7YFN9ogBx1U7fV544q8BzowxquyDzA?e=wocAcv&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
