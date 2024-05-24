@@ -60,3 +60,10 @@ Resultados:
 </details>
 
 ## Pruebas Monkey
+
+* Resultados de las pruebas Monkey generando 100 eventos:
+* Comando utilizado: `adb shell monkey -p com.miso.appvinilos -v 100`
+* Se lograron ejecutar los 100 eventos sin generar ningún error:
+![Screenshot 2024-05-24 at 12 39 59 AM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/7f792ecd-f92e-46b0-a172-1465475f6971)
+
+
