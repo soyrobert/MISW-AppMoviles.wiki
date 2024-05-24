@@ -4,3 +4,59 @@ A continuación encontrará un documento que resume de forma detallada los punto
 📝  [Ver documento.](https://github.com/soyrobert/MISW-AppMoviles/files/15308671/Documento.pdf)
 
 🔢 [Ver Miro](https://miro.com/app/board/uXjVKIGqiFk=/?share_link_id=618831766149)
+
+# Pruebas
+
+## Pruebas con Firebase
+Pruebas de Reconocimiento Aleatorias: Pruebas Robo
+Resultados:
+![Screenshot 2024-05-23 at 11 45 41 PM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/74cc63f7-53b4-4330-b783-1f7d89be56da)
+
+<details>
+
+  <summary>Pixel 5, API Level 30</summary>
+
+* Se ejecutaron 137 acciones generando un gráfico como el siguiente: 
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/45a63481-3880-4341-92d2-a3481fe6207b)
+* El CPU no sobrepasa el 26% durante la ejecución lo cual es positivo, el uso más alto de memoria RAM es de 300K
+![Screenshot 2024-05-23 at 11 53 10 PM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/21a849ad-b879-48ce-9d06-241e4af28961)
+
+</details>
+
+<details>
+
+  <summary>OnePlus Nord2 5G, API Level 33</summary>
+
+* Se ejecutaron 129 acciones generando un gráfico como el siguiente: 
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/3a6f2b84-3cd3-41c5-9f23-b3051ab51507)
+* El CPU no sobrepasa el 28% durante la ejecución lo cual es positivo, el uso más alto de memoria RAM es de 220K
+![Screenshot 2024-05-23 at 11 59 45 PM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/3275c19a-0c6b-4d71-ac72-9600ea286b1c)
+
+
+</details>
+
+<details>
+
+  <summary>Mate 9, API Level 24</summary>
+
+* En este dispositivo se genera un error al ir a la pantalla de Crear Album, por lo tanto la prueba falla.
+* Se ejecutaron 19 acciones generando un gráfico como el siguiente: 
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/2efdc039-a979-44e0-98d7-c14df8c37314)
+* El CPU no sobrepasa el 25% durante la ejecución lo cual es positivo, el uso más alto de memoria RAM es de 170k
+![Screenshot 2024-05-24 at 12 01 50 AM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/06ed0692-c31a-46c1-a91d-05be202d7efc)
+
+
+</details>
+
+<details>
+
+  <summary>Galaxy A03s, API Level 33</summary>
+
+* Se ejecutaron 113 acciones generando un gráfico como el siguiente: 
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/5eebd88c-d395-4888-8857-2b5ab0e46ba1)
+* El CPU no sobrepasa el 32% durante la ejecución lo cual es positivo, el uso más alto de memoria RAM es de 180k
+![Screenshot 2024-05-24 at 12 05 12 AM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/8ca1e878-3a18-48bb-8412-969ec3f9f6aa)
+
+</details>
+
+## Pruebas Monkey
