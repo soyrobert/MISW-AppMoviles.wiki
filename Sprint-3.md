@@ -66,4 +66,20 @@ Resultados:
 * Se lograron ejecutar los 100 eventos sin generar ningún error:
 ![Screenshot 2024-05-24 at 12 39 59 AM](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/7f792ecd-f92e-46b0-a172-1465475f6971)
 
+# Perfilamiento de desempeño
 
+En cada dispositivo se procedió a hacer el análisis de perfilamiento de desempeño con los siguientes pasos sobre la aplicación:
+
+1. abrir aplicación
+2. ir a listado albums
+3. entrar al album 1 y devolverse a listado albums
+4. entrar al album 2 y devolverse a listado albums
+5. ir a listado artistas
+6. entrar al artista 1 y devolverse a listado artistas
+7. ir a listado coleccionistas
+8. ir a home
+
+* [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1-entregafinal)
+* [Perfilamiento dispositivo 2 - Samsung Galaxy A22](Perfilamiento-dispositivo-2-entregafinal)
+* [Perfilamiento dispositivo 3 - Pixel 7 Pro](Perfilamiento-dispositivo-3-Pixel-7-Pro-entregafinal)
+* [Perfilamiento dispositivo 4 - Pixel 8 Pro API 31](Perfilamiento-dispositivo-4-Pixel-8-Pro-API-31-entregafinal)
