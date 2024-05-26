@@ -197,6 +197,68 @@ https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/bf9cb315-93c4-421b
 
 </details>
 
+<details>
+
+<summary>Sugerencias</summary>
+
+Unexposed Text
+[68,148][517,766]
+Possible text detected: Folk
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[563,148][1012,766]
+Possible text detected: Salsa
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[68,812][517,1430]
+Possible text detected: Classical
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[563,812][1012,1498]
+Possible text detected: Salsa
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[68,148][517,766]
+Possible text detected: MERCEDES
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[68,148][517,766]
+Possible text detected: SOSA
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[563,148][1012,766]
+Possible text detected: NO BOUNDARIES
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[68,812][517,1430]
+Possible text detected: SONG NAME
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[563,812][1012,1498]
+Possible unexposed texts detected, including "Rubén Blades y Seis del Solar".
+This item may not expose its content to accessibility services.
+
+Unexposed Text
+[68,1544][517,1980]
+Possible text detected: DIO
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[563,1544][1012,1980]
+Possible text detected: a man and
+Ensure this item's accessibility label includes its visible text.
+
+
+</details>
+
 </details>
 
 
