@@ -190,4 +190,6 @@ Se muestran 2 issues de accesibilidad:
 
 # Micro-optimizaciones realizadas
 
-
+* Code inspector
+* Caché
+* Implementación de Dispatcher.IO 
