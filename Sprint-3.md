@@ -63,7 +63,7 @@ Resultados:
 
   <summary>Mate 9, API Level 24</summary>
 
-* En este dispositivo se genera un error al ir a la pantalla de Crear Album, por lo tanto la prueba falla.
+* En este dispositivo se genera un error al ir a la pantalla de Crear Album, por lo tanto la prueba falla, se reporto el respectivo issue en el proyecto.
 * Se ejecutaron 19 acciones generando un gráfico como el siguiente: 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/2efdc039-a979-44e0-98d7-c14df8c37314)
 * El CPU no sobrepasa el 25% durante la ejecución lo cual es positivo, el uso más alto de memoria RAM es de 170k
