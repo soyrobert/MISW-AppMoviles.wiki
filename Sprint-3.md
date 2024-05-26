@@ -191,5 +191,12 @@ Se muestran 2 issues de accesibilidad:
 # Micro-optimizaciones realizadas
 
 * Code inspector
+
+Antes de arreglar:
+
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/b3bcd018-932d-426e-8dbc-a840d15651cb)
+
+Después de arreglar:
+
 * Caché
 * Implementación de Dispatcher.IO 
