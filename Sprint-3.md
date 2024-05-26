@@ -120,7 +120,14 @@ Despues de realizar las pruebas de distintos tipos, encontramos que la aplicaci√
 2. Se deber√≠a probar la app con personas reales que tengan algun tipo de discapacidad para determinar el nivel de accesibilidad desde el punto de vista de un usuario real.
 
 ## Evidencias de las pruebas de accesibilidad
-<h3 style="color:red;">TBD</h3>
+
+
+<details>
+<summary>Experiencia cuando el dispositivo se queda sin Internet</summary>
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/51b0ffb3-7f9b-48d4-9fef-d182698d0b98)
+</details>
+
+
 
 ## Conclusiones
 1. Hacer una app 100% accesible que cubra el 100% del mercado de dispositivos es complejo.
