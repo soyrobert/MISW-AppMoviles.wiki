@@ -215,9 +215,9 @@ y en ajustar la forma como construimos la instancia de retrofit para que ajuste 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/369cc16e-b99e-42ab-832b-125232d62a56)
 
 
-## Implementación de Dispatcher.IO 
+## Implementación de Dispatchers.IO 
 
-Finalmente implementamos Dispatchers.IO en los ViewModel para no usar el hilo principal en tareas de obtener datos desde el backend:
+Finalmente implementamos Dispatchers.IO en los ViewModel para no bloquear el hilo principal en tareas de obtener datos desde el backend:
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/6bd18adb-1a11-47b8-80b1-0623aebf6456)
  
