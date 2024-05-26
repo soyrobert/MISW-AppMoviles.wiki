@@ -5,6 +5,28 @@ A continuación encontrará un documento que resume de forma detallada los punto
 
 🔢 [Ver Miro](https://miro.com/app/board/uXjVKIGqiFk=/?share_link_id=618831766149)
 
+# Diseño Arquitectonico
+## Funcionalidades de la aplicación:
+
+* HU1 Ver catálogo de álbumes (Sprint 1 - ya implementada)
+* HU2 Ver información de un álbum (Sprint 1 - ya implementada)
+* HU3 Ver el listado de artistas (Sprint 2 - ya implementada)
+* HU4 Ver la información de un artista (Sprint 2 - ya implementada)
+* HU5 Ver el listado de coleccionistas (Sprint 2 - ya implementada)
+* HU6 Ver la información de un coleccionista (Sprint 3 - ya implementada)
+* HU7 Crear nuevo álbum (Sprint 3 - ya implementada)
+* HU9 Comentar y calificar un álbum  (Sprint 3 - ya implementada)
+
+## Diagrama de Componentes:
+
+## Diagrama de Paquetes:
+
+## Diagrama de Contexto:
+![Diagramas-v5-Contexto drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/ab821b27-4839-49bc-bf30-a144f01702b6)
+
+## Diagrama de Información:
+![Diagramas-v5-Clases drawio (1)](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/24b5798e-0e11-4c32-ac10-2bf50fcf925b)
+
 # Pruebas
 
 ## Pruebas con Firebase
