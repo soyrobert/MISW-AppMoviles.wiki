@@ -190,7 +190,7 @@ Se muestran 2 issues de accesibilidad:
 
 # Micro-optimizaciones realizadas
 
-* Code inspector
+## Code inspector
 
 Antes de arreglar:
 
@@ -198,5 +198,20 @@ Antes de arreglar:
 
 Después de arreglar:
 
-* Caché
-* Implementación de Dispatcher.IO 
+## Implementación de Caché
+
+Una mejora importante que en el desempeño de la app fue la implementación de Caché. Esta mejora la vimos reflejada en el perfilamiento de desempeño de la app en diferentes dispositivos y emuladores. Esta mejora consiste en ajustar el Network Service Adapter de retrofit para que use caché:
+
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/45651d46-8b6b-4f81-b0df-28b7e80c8607)
+
+y en ajustar la forma como construimos la instancia de retrofit para que ajuste el comportamiento dependiendo de si hay o no conexión a internet en el dispositivo:
+
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/369cc16e-b99e-42ab-832b-125232d62a56)
+
+
+## Implementación de Dispatcher.IO 
+
+Finalmente implementamos Dispatchers.IO en los ViewModel para no usar el hilo principal en tareas de obtener datos desde el backend:
+
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/6bd18adb-1a11-47b8-80b1-0623aebf6456)
+ 
