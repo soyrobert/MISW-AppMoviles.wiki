@@ -184,3 +184,5 @@ Se muestran 2 issues de accesibilidad:
 2. Las pruebas de accesibilidad se pueden ver afectadas por factores subjetivos sesgadas por opiniones y gustos.
 3. La app de vinilos para ser una app con 8 funcionaldiades principales, cuenta con un excelente nivel de accesibilidad en los dispotivos probados. (mencionados arriba)
 4. Es más facil y barato implementar accesibilidad desde el principio del desarrollo de una App que al final.
+
+# Documento de Estrategia y Resultado de Pruebas
