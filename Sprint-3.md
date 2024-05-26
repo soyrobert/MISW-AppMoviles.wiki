@@ -124,7 +124,9 @@ Despues de realizar las pruebas de distintos tipos, encontramos que la aplicaci√
 
 <details>
 <summary>Experiencia cuando el dispositivo se queda sin Internet</summary>
+
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/51b0ffb3-7f9b-48d4-9fef-d182698d0b98)
+
 </details>
 
 
