@@ -86,3 +86,7 @@ En cada dispositivo se procedió a hacer el análisis de perfilamiento de desemp
 * [Perfilamiento dispositivo 4 - Pixel 8 Pro API 31](Perfilamiento-dispositivo-4-Pixel-8-Pro-API-31-entregafinal)
 
 # Reporte del análisis de accesibilidad de la app 
+
+## Introducción
+
+El presente reporte tiene como objetivo detallar los aspectos de accesibilidad presentes en la aplicación móvil desarrollada, identificando tanto las características que facilitan el uso para personas con discapacidad como las áreas que requieren mejoras.
