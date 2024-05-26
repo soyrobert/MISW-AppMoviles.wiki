@@ -8,19 +8,19 @@ Autor análisis: Robert Castro
 
 ## Estadísticas
 
-![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/7482b4a8-a460-4daa-8709-840ba937baae)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/faccd791-da53-4962-b0ba-d4d7fe03898a)
 
 ### Estadísticas de CPU
 
 La gráfica muestra que la aplicación utiliza un promedio del 40% de CPU, con picos ocasionales que alcanzan el 50%. Estos picos indican procesos en donde se requiere mayor uso de CPU y en donde posiblemente podríamos optimizar. A pesar de los picos, el uso general del CPU se mantiene estable, siendo positivo para el rendimiento de la aplicación. Según la actividad en los threads nos indica que la aplicación gestiona múltiples operaciones en paralelo, manteniendo un balance entre uso moderado y tareas intensivas.
 
-![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/dc0c1610-a1c2-48b2-809a-49a391843afc)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/b1a22dd3-5e01-4c15-8d14-83e9c7c47985)
 
 ### Estadísticas de memoria
 
 La gráfica muestra un aumento constante en el uso de memoria de la aplicación, comenzando alrededor de 60 MB y ascendiendo hasta aproximadamente 140 MB. Este incremento progresivo de cerca de 64 MB a lo largo del período observado indica que una vez se ha accedido a las distintas pantallas y se vuelve a estas pantallas el uso de la memoria disminuye.
 
-![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/00eeddab-e0f7-419e-a0c1-863dbd8144b5)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/5cd96ab1-48d2-4c70-9953-f26a883a9e84)
 
 ### Desempeño Network
 
