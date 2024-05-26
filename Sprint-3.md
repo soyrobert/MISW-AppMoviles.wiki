@@ -70,14 +70,15 @@ Resultados:
 
 En cada dispositivo se procedió a hacer el análisis de perfilamiento de desempeño con los siguientes pasos sobre la aplicación:
 
-1. abrir aplicación
-2. ir a listado albums
-3. entrar al album 1 y devolverse a listado albums
-4. entrar al album 2 y devolverse a listado albums
-5. ir a listado artistas
-6. entrar al artista 1 y devolverse a listado artistas
-7. ir a listado coleccionistas
-8. ir a home
+1. Abrir aplicación
+2. Ir a listado albums
+3. Entrar al album 1
+4. Escribir comentario
+5. Devolverse al listado de albums
+5. Ir a listado de artistas
+6. Entrar al artista 1 y devolverse a listado artistas
+7. Ir a listado coleccionistas y entrar en el coleccionista 3
+8. Ir a home
 
 * [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1-entregafinal)
 * [Perfilamiento dispositivo 2 - Samsung Galaxy A22](Perfilamiento-dispositivo-2-entregafinal)
