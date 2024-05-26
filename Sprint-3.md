@@ -199,7 +199,9 @@ https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/bf9cb315-93c4-421b
 
 <details>
 
-<summary>Sugerencias</summary>
+<summary>Sugerencias en textos</summary>
+
+Las siguientes sugerencias fueron verificadas y si se muestran los textos.
 
 Unexposed Text
 [68,148][517,766]
@@ -257,6 +259,30 @@ Possible text detected: a man and
 Ensure this item's accessibility label includes its visible text.
 
 
+</details>
+
+<details>
+
+<summary>Sugerencias en textos</summary>
+
+Las siguientes sugerencias fueron verificadas y el contraste no afecta la virilidad del contenido.
+El texto sigue siendo legible.
+Debemos probar con una persona que tenga problemas visuales.
+
+Text contrast
+[107,536][973,958]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 3.38. This ratio is based on an estimated foreground color of #888888 and an estimated background color of #FAF9FD. Consider using colors that result in a contrast ratio greater than 4.50 for small text, or 3.00 for large text.
+
+Text contrast
+[107,958][222,1003]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 3.38. This ratio is based on an estimated foreground color of #888888 and an estimated background color of #FAF9FD. Consider using colors that result in a contrast ratio greater than 4.50 for small text, or 3.00 for large text.
+
+Text contrast
+[452,1087][628,1144]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.26. This ratio is based on an estimated foreground color of #949498 and an estimated background color of #DFDEE2. Consider using colors that result in a contrast ratio greater than 4.50 for small text, or 3.00 for large text.
 </details>
 
 </details>
