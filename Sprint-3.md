@@ -192,11 +192,17 @@ Se muestran 2 issues de accesibilidad:
 
 ## Code inspector
 
+Utilizamos el code inspector para eliminar pedazos de códigos que no son necesarios para el funcionamiento de la app pero si pueden tener un costo en el desempeño.
+
 Antes de arreglar:
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/b3bcd018-932d-426e-8dbc-a840d15651cb)
 
 Después de arreglar:
+
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/17055234/8e298da6-475e-4d75-b9cb-65dbdac39a46)
+
+ya estas últimas sugerencias del code inspector no las encontramos validas dado que al remover los parámetros se daña el funcionamiento de la app. Efectivamente son parámetros que si estamos utilizando en el proceso.
 
 ## Implementación de Caché
 
