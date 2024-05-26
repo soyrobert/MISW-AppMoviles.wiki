@@ -129,6 +129,14 @@ Despues de realizar las pruebas de distintos tipos, encontramos que la aplicaci√
 
 </details>
 
+<details>
+<summary>Lint sin Issues de accesibilidad</summary>
+
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/256e6378-862b-439b-ab09-0d83e31d6d83)
+
+
+</details>
+
 
 
 ## Conclusiones
