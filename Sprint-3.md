@@ -179,6 +179,20 @@ Se muestran 2 issues de accesibilidad:
 
 </details>
 
+<details>
+<summary>Prueba de accesibilidad con Talkback</summary>
+
+https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/bf9cb315-93c4-421b-b931-3dbf422bf86b
+
+</details>
+
+<details>
+<summary>Prueba de accesibilidad con Accesibility Scanner</summary>
+
+
+</details>
+
+
 
 ## Conclusiones
 1. Hacer una app 100% accesible que cubra el 100% del mercado de dispositivos es complejo.
