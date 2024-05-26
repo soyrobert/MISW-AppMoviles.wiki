@@ -30,8 +30,8 @@ Se notan aumentos en las solicitudes al backend al acceder por primera vez a cad
 
 ### Video ejecución en Samsung Galaxy A22
 
+https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/e5f38e67-b613-4150-b0d4-06c91909727f
 
-https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/34f4666b-9965-47dd-ab99-fb7d0f1b0325
 
 
 
