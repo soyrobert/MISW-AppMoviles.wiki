@@ -1,5 +1,6 @@
 # APK
 El apk se encuentra en el release del sprint 3
+https://github.com/soyrobert/MISW-AppMoviles/releases/tag/release_iteracion3
 
 # Texto de la retrospectiva
 A continuación encontrará un documento que resume de forma detallada los puntos más importantes de la retrospectiva de la semana.
