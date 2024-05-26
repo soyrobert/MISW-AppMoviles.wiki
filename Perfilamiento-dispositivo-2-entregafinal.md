@@ -26,7 +26,7 @@ La gráfica muestra un aumento constante en el uso de memoria de la aplicación,
 
 Se notan aumentos en las solicitudes al backend al acceder por primera vez a cada pantalla. Cuando se retorna a una pantalla previamente visitada, estos picos no se presentan, lo que indica el uso de almacenamiento local de datos para reducir las peticiones al servidor.
 
-![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/4ecd416e-7a64-4f16-b206-e8c4765c5cb4)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/f101cbc7-a9d1-4c2b-b5c7-8f26200b510a)
 
 ### Video ejecución en Samsung Galaxy A22
 
