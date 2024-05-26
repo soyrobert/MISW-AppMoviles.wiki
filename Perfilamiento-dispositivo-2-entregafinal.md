@@ -12,19 +12,19 @@ Autor análisis: Robert Castro
 
 ### Estadísticas de CPU
 
-La gráfica muestra que la aplicación utiliza un promedio del 40% de CPU, con picos ocasionales que alcanzan el 50%. Estos picos indican procesos en donde se requiere mayor uso de CPU y en donde posiblemente podríamos optimizar. A pesar de los picos, el uso general del CPU se mantiene estable, siendo positivo para el rendimiento de la aplicación. Según la actividad en los threads nos indica que la aplicación gestiona múltiples operaciones en paralelo, manteniendo un balance entre uso moderado y tareas intensivas.
+En cuanto a CPU muestra un uso significativo fluctuando entre 50% y 90%, con múltiples hilos de renderizado activos y constantes tareas en el hilo principal, con lo cual sugiere que hay una carga relativamente importante a tener en cuenta. Para mejorar el rendimiento, se podría optimizar las tareas del hilo principal, reduciendo el uso de hilos de renderizado, realizar un profiling detallado para identificar y optimizar funciones de alto consumo de CPU.
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/b1a22dd3-5e01-4c15-8d14-83e9c7c47985)
 
 ### Estadísticas de memoria
 
-La gráfica muestra un aumento constante en el uso de memoria de la aplicación, comenzando alrededor de 60 MB y ascendiendo hasta aproximadamente 140 MB. Este incremento progresivo de cerca de 64 MB a lo largo del período observado indica que una vez se ha accedido a las distintas pantallas y se vuelve a estas pantallas el uso de la memoria disminuye.
+En cuanto al uso de memoria, se incrementa conforme se hace el uso de la misma, comenzando en aproximadamente 64 MB y alcanzando alrededor de 180 MB, lo que puede indicar que hay oportunidad de mejora en cuanto a consumo de memoria. Gran parte parte de la memoria utilizada está ocupada por objetos de Java/Kotlin y asignaciones nativas. Para mejorar el rendimiento se podría identificar objetos para asegurar la liberación de recursos cuando ya no se necesiten. 
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/5cd96ab1-48d2-4c70-9953-f26a883a9e84)
 
 ### Desempeño Network
 
-Se notan aumentos en las solicitudes al backend al acceder por primera vez a cada pantalla. Cuando se retorna a una pantalla previamente visitada, estos picos no se presentan, lo que indica el uso de almacenamiento local de datos para reducir las peticiones al servidor.
+En cuanto a red muestra picos de actividad en el tráfico de red con periodos de inactividad, los cuales resultan normales en el uso de una aplicación. Solicitudes a rutas como "albums" y "comments" con tamaños de datos relativamente pequeños y tiempos de respuesta variados entre 2 ms y más de 250 ms. La mayoría de las solicitudes tienen un estado de éxito 200, con lo cual se puede observar los mecanismos de caché implementados que mejoraron en cuanto al perfilamiento anterior. 
 
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/f101cbc7-a9d1-4c2b-b5c7-8f26200b510a)
 
