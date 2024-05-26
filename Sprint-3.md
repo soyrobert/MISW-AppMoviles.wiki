@@ -114,6 +114,7 @@ En cada dispositivo se procedió a hacer el análisis de perfilamiento de desemp
 * [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1-entregafinal)
 * [Perfilamiento dispositivo 2 - Samsung Galaxy A22](Perfilamiento-dispositivo-2-entregafinal)
 * [Perfilamiento dispositivo 3 - Pixel 7 Pro](Perfilamiento-dispositivo-3-Pixel-7-Pro-entregafinal)
+* [Perfilamiento dispositivo 4 - Pixel 8 Pro API 31](perfilamiento-dispositivo-4-Pixel-8-Pro-API-31)
 
 
 # Reporte del análisis de accesibilidad de la app Vinilos
