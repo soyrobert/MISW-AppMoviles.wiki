@@ -22,6 +22,9 @@ A continuación encontrará un documento que resume de forma detallada los punto
 
 ## Diagrama de Componentes:
 
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/0635f35d-c949-4db8-b31c-d68f5609fa9c)
+
+
 ## Diagrama de Paquetes:
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/f7ee127c-2832-4ea7-96a5-8ce6cae3b326)
 
