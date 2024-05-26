@@ -190,8 +190,11 @@ https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/bf9cb315-93c4-421b
 <summary>Prueba de accesibilidad con Accesibility Scanner</summary>
 
 <details>
+
 <summary>Resumen</summary>
+
 ![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142593813/62acb342-6124-4974-a471-ff4f1c7015c6)
+
 </details>
 
 </details>
