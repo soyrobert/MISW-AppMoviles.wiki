@@ -8,7 +8,7 @@ Autor análisis: Robert Castro
 
 ## Estadísticas
 
-![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/ba3ee7b8-2953-404b-8545-ddb5995c872e)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/7482b4a8-a460-4daa-8709-840ba937baae)
 
 ### Estadísticas de CPU
 
