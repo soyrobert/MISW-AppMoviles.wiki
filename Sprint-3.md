@@ -263,7 +263,7 @@ Ensure this item's accessibility label includes its visible text.
 
 <details>
 
-<summary>Sugerencias en textos</summary>
+<summary>Sugerencias en contraste</summary>
 
 Las siguientes sugerencias fueron verificadas y el contraste no afecta la virilidad del contenido.
 El texto sigue siendo legible.
