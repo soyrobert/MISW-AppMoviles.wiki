@@ -187,3 +187,7 @@ Se muestran 2 issues de accesibilidad:
 
 # Documento de Estrategia y Resultado de Pruebas
 [Iteración 3 - Estrategia  y Resultado de pruebas.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15447874/Iteracion.3.-.Estrategia.y.Resultado.de.pruebas.pdf)
+
+# Micro-optimizaciones realizadas
+
+
