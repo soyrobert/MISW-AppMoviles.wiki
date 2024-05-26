@@ -161,6 +161,17 @@ Despues de realizar las pruebas de distintos tipos, encontramos que la aplicaci√
 
 </details>
 
+<details>
+<summary>Resultados de Accesibilidad por parte de Firebase en Galaxy A03s, API Level 33</summary>
+
+<img width="1148" alt="Screenshot 2024-05-25 at 11 00 12 PM" src="https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/9f00b44a-ab2f-43cb-ad81-efc0f76dcaed">
+
+Se muestran 2 issues de accesibilidad:
+ 1. Es relacionado al contraste de colores del Boton agregar, el cual tiene un contraste bajo ya que el boton se encuentra deshabilitado hasta que los campos para crear el Album sean completados.
+ 2. Por las pruebas que se realizar al crear los features se dejaron dos albumes con el mismo nombre y genero un error de accesibilidad.
+
+
+</details>
 
 
 ## Conclusiones
