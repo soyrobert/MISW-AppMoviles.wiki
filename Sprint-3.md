@@ -75,10 +75,11 @@ En cada dispositivo se procedió a hacer el análisis de perfilamiento de desemp
 3. Entrar al album 1
 4. Escribir comentario
 5. Devolverse al listado de albums
-5. Ir a listado de artistas
-6. Entrar al artista 1 y devolverse a listado artistas
-7. Ir a listado coleccionistas y entrar en el coleccionista 3
-8. Ir a home
+6. Crear album
+7. Ir a listado de artistas
+8. Entrar al artista 1 y devolverse a listado artistas
+9. Ir a listado coleccionistas y entrar en el coleccionista 3
+10. Ir a home
 
 * [Perfilamiento dispositivo 1 - emulador Pixel 8 Pro Android Vanilla Ice Cream](Perfilamiento-dispositivo-1-entregafinal)
 * [Perfilamiento dispositivo 2 - Samsung Galaxy A22](Perfilamiento-dispositivo-2-entregafinal)
