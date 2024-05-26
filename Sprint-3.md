@@ -86,8 +86,44 @@ En cada dispositivo se procedió a hacer el análisis de perfilamiento de desemp
 * [Perfilamiento dispositivo 3 - Pixel 7 Pro](Perfilamiento-dispositivo-3-Pixel-7-Pro-entregafinal)
 * [Perfilamiento dispositivo 4 - Pixel 8 Pro API 31](Perfilamiento-dispositivo-4-Pixel-8-Pro-API-31-entregafinal)
 
-# Reporte del análisis de accesibilidad de la app 
+# Reporte del análisis de accesibilidad de la app Vinilos
 
 ## Introducción
 
 El presente reporte tiene como objetivo detallar los aspectos de accesibilidad presentes en la aplicación móvil desarrollada, identificando tanto las características que facilitan el uso para personas con discapacidad como las áreas que requieren mejoras.
+
+## 1. Alcance y Metodología
+* Aplicación evaluada: Vinilos
+* Versión de la aplicación: v3.0.0 (Sprint3)
+* Plataforma: Android
+* Lenguaje de programación: Kotlin
+* Fecha de evaluación: 25 de mayo de 2024
+* Metodología de evaluación: Para las pruebas y análisis de accesibilidad, usamos las siguientes técnicas y herramientas:
+  1. Accessibility Scanner para Android.
+  2. App de Test de Accesibilidad
+  3. Lint a través del inspector de codigo.
+  4. TalkBack
+  5. Firebase Testlab
+
+## 2. Hallazgos
+Despues de realizar las pruebas de distintos tipos, encontramos que la aplicación cuenta con excelentes niveles de accesibilidad para los dispotivios destino donde trabajamos. 
+### Fortalezas
+1. La app cuanta con buen contraste de color.
+2. la navegación es sencilla de acceder.
+3. La navegación siempre está accesible.
+4. Compatible 100% con lectores de pantalla. Principalmente Talkback.
+5. Pasó el scan de accesibilidad. solo mostrando 1 issue por datos repetidos.
+6. En Lint de analisis de codigo resultó 100% libre de issues.
+
+### Oportunidades
+1. Se deberia probar la app de vinilos en mas dispotivios fisicos. Ya que el equipo solo contó  con 2 dispotivios fisicos Android.
+2. Se debería probar la app con personas reales que tengan algun tipo de discapacidad para determinar el nivel de accesibilidad desde el punto de vista de un usuario real.
+
+## Evidencias de las pruebas de accesibilidad
+<h3 style="color:red;">TBD</h3>
+
+## Conclusiones
+1. Hacer una app 100% accesible que cubra el 100% del mercado de dispositivos es complejo.
+2. Las pruebas de accesibilidad se pueden ver afectadas por factores subjetivos sesgadas por opiniones y gustos.
+3. La app de vinilos para ser una app con 8 funcionaldiades principales, cuenta con un excelente nivel de accesibilidad en los dispotivos probados. (mencionados arriba)
+4. Es más facil y barato implementar accesibilidad desde el principio del desarrollo de una App que al final.
