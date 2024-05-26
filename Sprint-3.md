@@ -115,6 +115,7 @@ En cada dispositivo se procedió a hacer el análisis de perfilamiento de desemp
 * [Perfilamiento dispositivo 2 - Samsung Galaxy A22](Perfilamiento-dispositivo-2-entregafinal)
 * [Perfilamiento dispositivo 3 - Pixel 7 Pro](Perfilamiento-dispositivo-3-Pixel-7-Pro-entregafinal)
 * [Perfilamiento dispositivo 4 - Pixel 8 Pro API 31](Perfilamiento-dispositivo-4-Pixel-8-Pro-API-31-entregafinal)
+* [Perfilamiento dispositivo 5 - Pixel 8 Pro API 31](Perfilamiento-dispositivo-4-Pixel-8-Pro-API-31-entregafinal-jhon)
 
 # Reporte del análisis de accesibilidad de la app Vinilos
 
