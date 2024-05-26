@@ -1,3 +1,6 @@
+# APK
+El apk se encuentra en el release del sprint 3
+
 # Texto de la retrospectiva
 A continuación encontrará un documento que resume de forma detallada los puntos más importantes de la retrospectiva de la semana.
 
@@ -20,8 +23,7 @@ A continuación encontrará un documento que resume de forma detallada los punto
 ## Diagrama de Componentes:
 
 ## Diagrama de Paquetes:
-
-![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/52dade39-c509-4c07-8e3f-fdaf20f818b9)
+![image](https://github.com/soyrobert/MISW-AppMoviles/assets/142275813/f7ee127c-2832-4ea7-96a5-8ce6cae3b326)
 
 ## Diagrama de Contexto:
 ![Diagramas-v5-Contexto drawio](https://github.com/soyrobert/MISW-AppMoviles/assets/142242801/ab821b27-4839-49bc-bf30-a144f01702b6)
