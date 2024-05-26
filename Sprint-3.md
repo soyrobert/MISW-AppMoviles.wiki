@@ -186,3 +186,4 @@ Se muestran 2 issues de accesibilidad:
 4. Es más facil y barato implementar accesibilidad desde el principio del desarrollo de una App que al final.
 
 # Documento de Estrategia y Resultado de Pruebas
+[Iteración 3 - Estrategia  y Resultado de pruebas.pdf](https://github.com/soyrobert/MISW-AppMoviles/files/15447874/Iteracion.3.-.Estrategia.y.Resultado.de.pruebas.pdf)
